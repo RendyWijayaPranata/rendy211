@@ -1,0 +1,2 @@
+<?php
+<img src="{{ asset('images/anggota1.jpg') }}" class="card-img-top" alt="Anggota 1">
